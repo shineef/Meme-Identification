@@ -1,6 +1,8 @@
 # How Hard Is It to Identify AI-Generated Meme Ideas?
 
-> Code and data for the paper (to appear)
+> Code and data for the paper, published at the AACL-IJCNLP 2026 Student Research Workshop (SRW).
+
+[[Paper]](https://aclanthology.org/2026.aacl-srw.1/) [[Poster]](https://shineef.github.io/files/Meme_Poster.pdf)
 
 We collected 2,735 popular memes from r/memes and used Qwen3.8-27B to extract each meme's template description and its text as the human idea. 
 
@@ -44,4 +46,25 @@ python lr_seed.py                                    # logistic regression
 python data_to_text.py && python fasttext_runs.py    # fastText (autotune, 15 min per run)
 python xlmr_seeds.py && python xlmr_seeds_large.py   # XLM-R base and large (GPU)
 (cd finetune && python gemma_ft.py && python gemma_eval_seeds.py)   # Gemma 4 LoRA (GPU)
+```
+
+## Citation
+
+```bibtex
+@inproceedings{fang-zhao-2026-hard,
+    title = "How Hard Is It to Identify {AI}-Generated Meme Ideas?",
+    author = "Fang, Xinyi  and
+      Zhao, Jin",
+    editor = "Hong, Shibo  and
+      Zhou, Yuhang  and
+      Sun, Wenhe",
+    booktitle = "Proceedings of the 15th International Joint Conference on Natural Language Processing and the 5th Conference of the {A}sia-Pacific Chapter of the {A}ssociation for {C}omputational {L}inguistics (Volume 4: Student Research Workshop)",
+    month = nov,
+    year = "2026",
+    address = "Hengqin, Zhuhai, China",
+    publisher = "Association for Computational Linguistics",
+    url = "https://aclanthology.org/2026.aacl-srw.1/",
+    pages = "1--10",
+    ISBN = "979-8-89176-442-2"
+}
 ```
